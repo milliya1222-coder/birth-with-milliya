@@ -286,4 +286,9 @@
     <lastmod>2026-11-09</lastmod>
   </url>
   <url><loc>https://birthwithmilliya.com/ayurveda/talk/</loc></url>
+  <url>
+    <loc>https://birthwithmilliya.com/zuoxun/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

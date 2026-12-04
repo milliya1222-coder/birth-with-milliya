@@ -21,7 +21,7 @@
 <link rel="icon" type="image/png" href="https://birthwithmilliya.com/images/logo/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Noto+Serif+JP:wght@400;500;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F7F1E6;
@@ -31,7 +31,7 @@
   --clay:#B85C38;
   --gold:#B48A59;
   --line:rgba(58,42,30,.14);
-  --serif:"Noto Serif JP",serif;
+  --serif:"Klee One","Noto Serif JP",serif;
   --sans:"Noto Sans JP",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -44,8 +44,14 @@ body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weigh
 
 .masthead{padding:46px 0 38px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px}
-.masthead h1{font-family:var(--serif);font-weight:700;font-size:clamp(26px,5.4vw,42px);line-height:1.38;letter-spacing:.01em}
-.masthead h1 em{font-style:normal;color:var(--clay)}
+.masthead .orn{display:flex;align-items:center;gap:12px;margin-bottom:22px;color:var(--gold)}
+.masthead .orn::before{content:"";height:1px;width:34px;background:currentColor;opacity:.5}
+.masthead .orn span{font-size:12px;letter-spacing:.28em}
+.masthead h1{font-family:var(--serif);font-weight:400;line-height:1.58}
+.masthead h1 .l1{display:block;font-size:clamp(19px,4.2vw,29px);letter-spacing:.2em;color:var(--ink-soft)}
+.masthead h1 .l2{display:block;margin-top:6px;font-size:clamp(28px,6.6vw,48px);letter-spacing:.12em;font-weight:600}
+.masthead h1 em{font-style:normal;color:var(--clay);white-space:nowrap}
+.masthead .rule{width:46px;height:1px;background:var(--line);margin:26px 0 0}
 .standfirst{margin-top:20px;font-size:15px;color:var(--ink-soft)}
 .credit{margin-top:26px;font-size:12px;color:var(--ink-soft);letter-spacing:.06em}
 
@@ -53,7 +59,7 @@ section{padding:50px 0 6px;border-top:1px solid var(--line)}
 section:first-of-type{border-top:none}
 .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
 .sec-num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.2em;padding-top:5px;flex:none}
-.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(19px,3.8vw,25px);line-height:1.5}
+.sec-head h2{font-family:var(--serif);font-weight:600;letter-spacing:.05em;font-size:clamp(19px,3.8vw,25px);line-height:1.5}
 .sec-note{font-size:13.5px;color:var(--ink-soft);margin:0 0 24px}
 p{font-size:15px;margin-bottom:16px}
 
@@ -74,18 +80,18 @@ p{font-size:15px;margin-bottom:16px}
 
 .herbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:4px 0 22px}
 .herb{border:1px solid var(--line);border-radius:3px;padding:15px 16px}
-.herb .h-ja{font-family:var(--serif);font-weight:500;font-size:15.5px}
+.herb .h-ja{font-family:var(--serif);font-weight:600;letter-spacing:.06em;font-size:15.5px}
 .herb .h-sub{font-size:11.5px;color:var(--gold);letter-spacing:.1em;margin-top:2px}
 .herb .h-t{font-size:12.5px;color:var(--ink-soft);margin-top:8px;line-height:1.85}
 
 .steps{list-style:none;counter-reset:s}
 .steps li{counter-increment:s;display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:12.5px;color:var(--gold);flex:none;padding-top:7px;letter-spacing:.08em}
-.st-b{font-family:var(--serif);font-weight:500;font-size:15.5px;margin-bottom:4px}
+.st-b{font-family:var(--serif);font-weight:600;letter-spacing:.12em;font-size:15.5px;margin-bottom:4px}
 .st-t{font-size:13.5px;color:var(--ink-soft);line-height:1.9}
 
 .callout{margin:26px 0 10px;padding:24px 26px;background:var(--paper-deep);border-radius:3px}
-.callout .big{font-family:var(--serif);font-weight:500;font-size:clamp(17px,3.9vw,22px);line-height:1.65;color:var(--clay)}
+.callout .big{font-family:var(--serif);font-weight:600;letter-spacing:.03em;font-size:clamp(17px,3.9vw,22px);line-height:1.65;color:var(--clay)}
 .callout p{font-size:13.5px;color:var(--ink-soft);margin:14px 0 0}
 .callout p:last-child{margin-bottom:0}
 .stop{margin:22px 0 10px;padding:20px 22px;border:1px solid rgba(184,92,56,.4);border-radius:3px}
@@ -102,7 +108,7 @@ p{font-size:15px;margin-bottom:16px}
 .faq .a{padding:0 0 18px 24px;font-size:13.5px;color:var(--ink-soft);line-height:1.95}
 
 .cta{margin:46px 0 0;padding:34px 30px;background:var(--paper-deep);border-radius:3px;text-align:center}
-.cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(18px,3.9vw,23px);line-height:1.6}
+.cta h2{font-family:var(--serif);font-weight:600;letter-spacing:.03em;font-size:clamp(18px,3.9vw,23px);line-height:1.6}
 .cta p{font-size:13.5px;color:var(--ink-soft);margin:14px auto 22px;max-width:30em}
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn{display:inline-block;padding:13px 26px;border-radius:100px;font-size:13.5px;letter-spacing:.06em;text-decoration:none;transition:opacity .18s}
@@ -138,8 +144,9 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
 
 <header class="masthead">
   <div class="wrap">
-    <div class="eyebrow">At-home Yomogi Steam</div>
-    <h1>おうちでも、<br>自分のために<em>よもぎ蒸し</em></h1>
+    <div class="orn"><span>At-home Yomogi Steam</span></div>
+    <h1><span class="l1">おうちでも、</span><span class="l2">自分のために<em>よもぎ蒸し</em></span></h1>
+    <div class="rule"></div>
     <p class="standfirst">
       専用の椅子は要りません。おうちの鍋と、同じ高さの椅子を二脚並べるだけで、じゅうぶんできます。<br>
       ただ、温度と時期だけは、いいかげんにできないところがあります——
@@ -197,7 +204,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <li><b>鍋 ひとつ</b><span>ハーブを煮ます。ステンレスでも土鍋でも。</span></li>
       <li><b>ボウル ひとつ</b><span>熱いハーブ湯を入れます。ステンレスがいちばん安心。二脚の椅子のあいだのすき間より、少し大きめのものを。</span></li>
       <li><b>同じ高さの椅子 二脚</b><span>並べて、あいだにこぶしひとつ分のすき間をあけます。そのすき間の上に座ります。座面がかたくて安定したもの——ダイニングチェアがちょうどよいです。キャスター付き、折りたたみ、座面が沈むものは使わないでください。</span></li>
-      <li><b>大きめのバスタオル、または長いスカート</b><span>腰から下を包んで保温します。これがないと蒸気がすぐ逃げてしまいます。</span></li>
+      <li><b>よもぎ蒸し用のマント、または大きめのバスタオル</b><span>マントがあればいちばん包まれます。なければ、大きめのバスタオルで太ももと椅子を覆うだけでじゅうぶん。長いスカートでも大丈夫です。</span></li>
       <li><b>タイマー</b><span>スマホでも。ただ、セットしたら少し遠くに置いてください。</span></li>
       <li><b>白湯を一杯</b><span>座っていると汗をかきます。終わったら水分を。</span></li>
     </ul>
@@ -236,7 +243,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <figure class="dw"><img src="/zuoxun/img/step1.png" alt="手描き：ざるに入った乾燥ハーブ" width="900" height="900" loading="lazy" decoding="async"><figcaption>① ハーブを用意する</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step2.png" alt="手描き：同じ高さの椅子を二脚並べ、すき間の下にハーブ湯のボウルを置く" width="900" height="900" loading="lazy" decoding="async"><figcaption>② 椅子を二脚並べる</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step3.png" alt="手描き：湯気の立つ鍋にハーブを入れる" width="900" height="900" loading="lazy" decoding="async"><figcaption>③ ハーブを煮る</figcaption></figure>
-      <figure class="dw"><img src="/zuoxun/img/step4.png" alt="手描き：フード付きのマントを着た人" width="900" height="900" loading="lazy" decoding="async"><figcaption>④ マントを着る</figcaption></figure>
+      <figure class="dw"><img src="/zuoxun/img/step4.png" alt="手描き：フード付きのマントを着た人" width="900" height="900" loading="lazy" decoding="async"><figcaption>④ マントを着る<br>（バスタオルでも）</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step5.png" alt="手描き：二脚の椅子のあいだに座り、目を閉じてほほえむ人" width="900" height="900" loading="lazy" decoding="async"><figcaption>⑤ 座って、何もしない</figcaption></figure>
     </div>
     <ol class="steps">
@@ -262,7 +269,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       </div></li>
       <li><div>
         <div class="st-b">包む</div>
-        <div class="st-t">バスタオルか長いスカートで、腰から下を椅子ごと包み、布が床まで届くようにします。そうすると蒸気がとどまります。</div>
+        <div class="st-t">マントがあれば、首からかぶって、布が床まで届くようにします。<br>マントがなくても大丈夫——大きめのバスタオルで太ももと椅子を覆い、まんなかのすき間をかこむだけでじゅうぶんです。蒸気が中にとどまれば、それでいいのです。</div>
       </div></li>
       <li><div>
         <div class="st-b">いる</div>
@@ -329,6 +336,10 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <details>
         <summary>よもぎ蒸しは効果がありますか？</summary>
         <div class="a">正直にお答えすると、大きな研究に裏づけられたものではありません。デトックス、引き締め、妊活に効く——そういう言い方を私はしません。<br>私が言えるのは、終わったあと体があたたかく、ゆるんでいて、その20分だけは自分だけのものだった、という方がとても多いということです。その価値は、効能にしなくてもじゅうぶんだと思っています。</div>
+      </details>
+      <details>
+        <summary>マントがないのですが、できますか？</summary>
+        <div class="a">できます。大きめのバスタオルで太ももと椅子を覆うだけでじゅうぶんです。長いスカートでも大丈夫。マントは包まれやすく手が出しやすいだけで、なくてもちゃんとできます。<br>このために道具を一式そろえる必要はありません。まずはおうちにあるもので試してみて、自分に合いそうだと思えてからでも遅くないのです。</div>
       </details>
       <details>
         <summary>精油を入れてもいいですか？</summary>
@@ -413,7 +424,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"HowToTool","name":"鍋"},
         {"@type":"HowToTool","name":"ステンレスのボウル"},
         {"@type":"HowToTool","name":"同じ高さの椅子 二脚"},
-        {"@type":"HowToTool","name":"バスタオルまたは長いスカート"},
+        {"@type":"HowToTool","name":"よもぎ蒸し用のマント、または大きめのバスタオル"},
         {"@type":"HowToTool","name":"タイマー"}
       ],
       "step":[
@@ -422,7 +433,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"HowToStep","name":"待つ","text":"さらに5〜10分、冷めるのを待ちます。この工程はとばさないでください。"},
         {"@type":"HowToStep","name":"たしかめる","text":"前腕の内側を蒸気にあてて3秒。手を引っこめたくなるならまだ熱すぎます。"},
         {"@type":"HowToStep","name":"座る","text":"下半身の衣類をとって二脚の椅子のあいだに座り、体重は左右の座面にのせます。まず10秒試してから落ち着きます。"},
-        {"@type":"HowToStep","name":"包む","text":"バスタオルか長いスカートで腰から下を椅子ごと包み、布を床まで届かせて保温します。"},
+        {"@type":"HowToStep","name":"包む","text":"マントがあれば首からかぶり、布を床まで届かせます。マントがなければ、大きめのバスタオルで太ももと椅子を覆い、まんなかのすき間をかこむだけでじゅうぶんです。"},
         {"@type":"HowToStep","name":"いる","text":"15〜20分。タイマーをかけ、その間は何もしないでいます。"},
         {"@type":"HowToStep","name":"おわる","text":"冷たい水で流さず、拭いてあたたかくし、白湯を飲んで少し横になります。"}
       ]
@@ -435,6 +446,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"Question","name":"よもぎ蒸しに効果はありますか？","acceptedAnswer":{"@type":"Answer","text":"よもぎ蒸しは大きな研究に裏づけられたものではなく、治療でもなく、医療行為の代わりにもなりません。デトックスや引き締め、妊活への効果をうたうことはできません。伝統的な産後と女性の体のケアのひとつで、終わったあと体があたたまり、ゆるむと感じる方が多くいらっしゃいます。"}},
         {"@type":"Question","name":"よもぎ蒸しをしてはいけないのはどんなときですか？","acceptedAnswer":{"@type":"Answer","text":"妊娠中（週数を問わず）、生理中や悪露が続いているとき、感染・炎症・かゆみ・いつもと違うおりものがあるとき、縫合部や傷が治りきっていないとき、避妊リングを入れた直後や手術直後、不妊治療の周期の途中、糖尿病など熱の感じ方が鈍くなる状態のときは避けてください。"}},
         {"@type":"Question","name":"産後はいつからよもぎ蒸しができますか？","acceptedAnswer":{"@type":"Answer","text":"悪露が終わり傷が完全に治ってから、目安は産後6週間以降で1か月健診に問題がないと言われてからです。会陰切開・縫合・帝王切開をされた方は必ず先に医師か助産師に確認してください。"}},
+        {"@type":"Question","name":"マントがなくてもよもぎ蒸しはできますか？","acceptedAnswer":{"@type":"Answer","text":"できます。大きめのバスタオルで太ももと椅子を覆うだけでじゅうぶんです。長いスカートでも大丈夫。マントは必需品ではありません。"}},
         {"@type":"Question","name":"よもぎ蒸しに精油を入れてもいいですか？","acceptedAnswer":{"@type":"Answer","text":"入れないでください。精油は濃度が高く、粘膜は皮膚よりデリケートです。薄めてもおすすめしません。香りには乾燥したハーブでじゅうぶんです。"}},
         {"@type":"Question","name":"よもぎ蒸しは何分、どのくらいの頻度でしますか？","acceptedAnswer":{"@type":"Answer","text":"1回15〜20分、月に1〜2回でじゅうぶんです。生理が終わって数日後がいちばん心地よい時期です。温度の原則は、我慢がいる熱さなら熱すぎる、ということです。"}}
       ]

@@ -21,6 +21,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-tc-webfont@1.2.0/lxgwwenkaitc-regular.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-tc-webfont@1.2.0/lxgwwenkaitc-bold.css">
 <style>
 :root{
   --paper:#F7F1E6;
@@ -31,7 +34,7 @@
   --gold:#B48A59;
   --herb:#657A5C;
   --line:rgba(58,42,30,.14);
-  --serif:"Noto Serif TC",serif;
+  --serif:"LXGW WenKai TC","Noto Serif TC",serif;
   --sans:"Noto Sans TC",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -48,8 +51,14 @@ body{
 /* 頁首 */
 .masthead{padding:46px 0 38px;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px}
-.masthead h1{font-family:var(--serif);font-weight:700;font-size:clamp(29px,6vw,46px);line-height:1.26;letter-spacing:.01em}
-.masthead h1 em{font-style:normal;color:var(--clay)}
+.masthead .orn{display:flex;align-items:center;gap:12px;margin-bottom:22px;color:var(--gold)}
+.masthead .orn::before{content:"";height:1px;width:34px;background:currentColor;opacity:.5}
+.masthead .orn span{font-size:12px;letter-spacing:.3em}
+.masthead h1{font-family:var(--serif);font-weight:400;line-height:1.5}
+.masthead h1 .l1{display:block;font-size:clamp(21px,4.6vw,33px);letter-spacing:.22em;color:var(--ink-soft)}
+.masthead h1 .l2{display:block;margin-top:6px;font-size:clamp(32px,7.4vw,55px);letter-spacing:.14em;font-weight:700}
+.masthead h1 em{font-style:normal;color:var(--clay);white-space:nowrap}
+.masthead .rule{width:46px;height:1px;background:var(--line);margin:26px 0 0}
 .standfirst{margin-top:20px;font-size:15.5px;color:var(--ink-soft)}
 .credit{margin-top:26px;font-size:12px;color:var(--ink-soft);letter-spacing:.06em}
 
@@ -58,7 +67,7 @@ section{padding:50px 0 6px;border-top:1px solid var(--line)}
 section:first-of-type{border-top:none}
 .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
 .sec-num{font-family:var(--serif);font-size:13px;color:var(--gold);letter-spacing:.2em;padding-top:5px;flex:none}
-.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(20px,4vw,26px);line-height:1.4}
+.sec-head h2{font-family:var(--serif);font-weight:700;letter-spacing:.06em;font-size:clamp(20px,4vw,26px);line-height:1.4}
 .sec-note{font-size:14px;color:var(--ink-soft);margin:0 0 24px}
 p{font-size:15.5px;margin-bottom:16px}
 p.lead{font-family:var(--serif);font-size:17px;line-height:1.85}
@@ -66,7 +75,7 @@ p.lead{font-family:var(--serif);font-size:17px;line-height:1.85}
 /* 三件事卡 */
 .first3{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden;margin-bottom:8px}
 .f3{background:var(--paper);padding:20px 22px 22px}
-.f3 h3{font-family:var(--serif);font-weight:600;font-size:16px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.f3 h3{font-family:var(--serif);font-weight:700;font-size:16px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
 .f3 h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--clay);flex:none}
 .f3 p{font-size:14px;color:var(--ink-soft);margin-bottom:0;line-height:1.75}
 .nolist{list-style:none;font-size:14px;color:var(--ink-soft);line-height:1.95}
@@ -76,14 +85,14 @@ p.lead{font-family:var(--serif);font-size:17px;line-height:1.85}
 /* 準備清單 */
 .kit{list-style:none;border-top:1px solid var(--line);margin-top:6px}
 .kit li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
-.kit b{font-family:var(--serif);font-weight:600;flex:none;min-width:9.5em}
+.kit b{font-family:var(--serif);font-weight:700;flex:none;min-width:9.5em}
 .kit span{color:var(--ink-soft);font-size:14px}
 @media(max-width:560px){.kit li{flex-direction:column;gap:4px}.kit b{min-width:0}}
 
 /* 藥草 */
 .herbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:4px 0 22px}
 .herb{border:1px solid var(--line);border-radius:3px;padding:15px 16px;background:var(--paper)}
-.herb .h-zh{font-family:var(--serif);font-weight:600;font-size:15.5px}
+.herb .h-zh{font-family:var(--serif);font-weight:700;letter-spacing:.08em;font-size:15.5px}
 .herb .h-ja{font-size:11.5px;color:var(--gold);letter-spacing:.1em;margin-top:2px}
 .herb .h-t{font-size:13px;color:var(--ink-soft);margin-top:8px;line-height:1.7}
 
@@ -91,21 +100,21 @@ p.lead{font-family:var(--serif);font-size:17px;line-height:1.85}
 .steps{list-style:none;counter-reset:s}
 .steps li{counter-increment:s;display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:12.5px;color:var(--gold);flex:none;padding-top:6px;letter-spacing:.08em}
-.st-b{font-family:var(--serif);font-weight:600;font-size:16px;margin-bottom:4px}
+.st-b{font-family:var(--serif);font-weight:700;letter-spacing:.14em;font-size:16px;margin-bottom:4px}
 .st-t{font-size:14px;color:var(--ink-soft);line-height:1.75}
 
 /* 強調框 */
 .callout{margin:26px 0 10px;padding:24px 26px;background:var(--paper-deep);border-radius:3px}
-.callout .big{font-family:var(--serif);font-weight:600;font-size:clamp(18px,4.2vw,23px);line-height:1.55;color:var(--clay)}
+.callout .big{font-family:var(--serif);font-weight:700;letter-spacing:.04em;font-size:clamp(18px,4.2vw,23px);line-height:1.55;color:var(--clay)}
 .callout p{font-size:14px;color:var(--ink-soft);margin:14px 0 0}
 .callout p:last-child{margin-bottom:0}
 .stop{margin:22px 0 10px;padding:20px 22px;border:1px solid rgba(184,92,56,.4);border-radius:3px}
-.stop h3{font-family:var(--serif);font-weight:600;font-size:15.5px;color:var(--clay);margin-bottom:10px}
+.stop h3{font-family:var(--serif);font-weight:700;font-size:15.5px;color:var(--clay);margin-bottom:10px}
 
 /* FAQ */
 .faq{border-top:1px solid var(--line);margin-top:8px}
 .faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;padding:16px 0;font-family:var(--serif);font-weight:600;font-size:15.5px;list-style:none;display:flex;gap:12px;align-items:flex-start}
+.faq summary{cursor:pointer;padding:16px 0;font-family:var(--serif);font-weight:400;font-size:15.5px;list-style:none;display:flex;gap:12px;align-items:flex-start}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::before{content:"Q";font-size:12px;color:var(--gold);letter-spacing:.1em;padding-top:5px;flex:none}
 .faq summary:hover{color:var(--clay)}
@@ -113,7 +122,7 @@ p.lead{font-family:var(--serif);font-size:17px;line-height:1.85}
 
 /* CTA */
 .cta{margin:46px 0 0;padding:34px 30px;background:var(--paper-deep);border-radius:3px;text-align:center}
-.cta h2{font-family:var(--serif);font-weight:600;font-size:clamp(19px,4.2vw,25px);line-height:1.5}
+.cta h2{font-family:var(--serif);font-weight:700;letter-spacing:.04em;font-size:clamp(19px,4.2vw,25px);line-height:1.5}
 .cta p{font-size:14.5px;color:var(--ink-soft);margin:14px auto 22px;max-width:30em}
 .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .btn{display:inline-block;padding:13px 26px;border-radius:100px;font-size:14px;letter-spacing:.06em;text-decoration:none;transition:opacity .18s}
@@ -154,8 +163,9 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
 
 <header class="masthead">
   <div class="wrap">
-    <div class="eyebrow">At-home Yoni Steam</div>
-    <h1>在家，也可以<br>為自己<em>坐薰</em></h1>
+    <div class="orn"><span>At-home Yoni Steam</span></div>
+    <h1><span class="l1">在家，也可以</span><span class="l2">為自己<em>坐薰</em></span></h1>
+    <div class="rule"></div>
     <p class="standfirst">
       不用買有洞的椅子，不用買一整套東西。家裡的鍋子和兩張一樣高的椅子就夠了。<br>
       只是溫度和時機有幾個地方不能馬虎——那個部位的皮膚，比妳想的薄很多。
@@ -211,7 +221,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <li><b>一個鍋</b><span>煮藥草用。不鏽鋼或陶鍋都好。</span></li>
       <li><b>一個盆或大碗</b><span>裝熱藥草水，不鏽鋼最安全。寬度要比兩張椅子中間那道縫再寬一些。</span></li>
       <li><b>兩張一樣高的椅子</b><span>並排放，中間留一個拳頭寬的縫，妳就坐在那道縫上面。椅面要硬、要穩——餐椅最合適，不要用有輪子的、折疊的、或椅面會凹的。</span></li>
-      <li><b>一條大浴巾或一件長裙</b><span>包住腰部以下保溫，蒸氣才不會一下就散掉。</span></li>
+      <li><b>坐薰罩篷，或一條大浴巾</b><span>有罩篷最好，從脖子罩下來把整個人包住。沒有的話，一條大浴巾蓋住大腿跟椅子就可以了，一件長裙也行。</span></li>
       <li><b>計時器</b><span>手機也可以，但設好就把它放遠一點。</span></li>
       <li><b>一杯溫水</b><span>坐著會流汗，結束後補水。</span></li>
     </ul>
@@ -250,7 +260,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <figure class="dw"><img src="/zuoxun/img/step1.png" alt="手繪：竹篩裡的乾藥草" width="900" height="900" loading="lazy" decoding="async"><figcaption>① 準備藥草</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step2.png" alt="手繪：兩張一樣高的椅子並排，中間留縫，下面放一鍋藥草水" width="900" height="900" loading="lazy" decoding="async"><figcaption>② 兩張椅子並排</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step3.png" alt="手繪：鍋子冒著蒸氣，藥草落進去" width="900" height="900" loading="lazy" decoding="async"><figcaption>③ 藥草放進去煮</figcaption></figure>
-      <figure class="dw"><img src="/zuoxun/img/step4.png" alt="手繪：披上兜帽罩篷的人" width="900" height="900" loading="lazy" decoding="async"><figcaption>④ 穿上罩篷</figcaption></figure>
+      <figure class="dw"><img src="/zuoxun/img/step4.png" alt="手繪：披上兜帽罩篷的人" width="900" height="900" loading="lazy" decoding="async"><figcaption>④ 穿上罩篷<br>（或大浴巾）</figcaption></figure>
       <figure class="dw"><img src="/zuoxun/img/step5.png" alt="手繪：坐在兩張椅子中間，閉著眼微笑" width="900" height="900" loading="lazy" decoding="async"><figcaption>⑤ 坐上去，什麼都不做</figcaption></figure>
     </div>
     <ol class="steps">
@@ -276,7 +286,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       </div></li>
       <li><div>
         <div class="st-b">包</div>
-        <div class="st-t">用大浴巾或長裙，把腰部以下連椅子一起包起來，讓布垂到地板。這樣蒸氣才留得住。</div>
+        <div class="st-t">有坐薰罩篷就穿上，從脖子罩下來，讓布垂到地板。<br>沒有罩篷完全沒關係——拿一條大浴巾，蓋住大腿跟椅子，把中間那道縫圍起來就好。重點只是讓蒸氣留在裡面，不要一下就散掉。</div>
       </div></li>
       <li><div>
         <div class="st-b">待著</div>
@@ -330,6 +340,10 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
       <details>
         <summary>坐薰有效嗎？</summary>
         <div class="a">我只能誠實說：沒有大型研究可以背書。網路上那些「排毒」「縮陰」「調理不孕」的說法，我不會那樣講。<br>我能說的是，很多女人坐完覺得身體是暖的、人是鬆的，而且她終於有二十分鐘是只屬於自己的。這件事的價值我認為不需要被誇大成療效。</div>
+      </details>
+      <details>
+        <summary>沒有罩篷怎麼辦？</summary>
+        <div class="a">用一條大浴巾蓋住大腿跟椅子就可以了，一件長裙也行。罩篷只是比較包得住、手可以伸出來，沒有它一樣做得起來。<br>真的不要為了做這件事先去買一整套東西——先用家裡現成的試過，覺得這件事適合自己，再談其他的。</div>
       </details>
       <details>
         <summary>可以加精油嗎？</summary>
@@ -413,7 +427,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"HowToTool","name":"煮水的鍋"},
         {"@type":"HowToTool","name":"不鏽鋼盆或大碗"},
         {"@type":"HowToTool","name":"一樣高的椅子兩張"},
-        {"@type":"HowToTool","name":"大浴巾或長裙"},
+        {"@type":"HowToTool","name":"坐薰罩篷、或大浴巾"},
         {"@type":"HowToTool","name":"計時器"}
       ],
       "step":[
@@ -422,7 +436,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"HowToStep","name":"等","text":"再等 5 到 10 分鐘讓它降溫，這一步不能跳過。"},
         {"@type":"HowToStep","name":"試","text":"用前臂內側試蒸氣停三秒，會想縮手就是太燙，繼續等。"},
         {"@type":"HowToStep","name":"坐","text":"脫掉下半身衣物，坐到兩張椅子中間，體重放在兩邊椅面上。先坐 10 秒確認穩定與溫度才坐穩。"},
-        {"@type":"HowToStep","name":"包","text":"用大浴巾或長裙把腰部以下包起來保溫。"},
+        {"@type":"HowToStep","name":"包","text":"有坐薰罩篷就從脖子罩下來，讓布垂到地板。沒有罩篷的話，用一條大浴巾蓋住大腿跟椅子，把中間的縫圍起來即可。"},
         {"@type":"HowToStep","name":"待著","text":"坐 15 到 20 分鐘，設計時器，期間什麼都不要做。"},
         {"@type":"HowToStep","name":"收","text":"結束後不要沖冷水，擦乾穿暖，喝溫水並躺著休息一下。"}
       ]
@@ -434,6 +448,7 @@ figcaption{margin-top:9px;font-size:12px;color:var(--ink-soft);letter-spacing:.0
         {"@type":"Question","name":"坐薰有效嗎？","acceptedAnswer":{"@type":"Answer","text":"坐薰沒有大型研究可以背書，也不是治療，不取代任何醫療處置。它不能排毒、縮陰或調理不孕。它是一種傳統的產後與女性身體照顧方式，許多人坐完覺得身體是暖的、人是放鬆的。"}},
         {"@type":"Question","name":"什麼情況不能做坐薰？","acceptedAnswer":{"@type":"Answer","text":"懷孕中（任何週數）、經期中或惡露未淨、有感染發炎搔癢或異常分泌物、有縫線或傷口未癒合、剛放避孕器或剛動完手術、正在試管療程中、糖尿病或任何讓對熱的感覺變鈍的狀況，都不要做。"}},
         {"@type":"Question","name":"產後多久可以坐薰？","acceptedAnswer":{"@type":"Answer","text":"等惡露結束、傷口完全癒合，至少產後六週。有會陰撕裂、縫線或剖腹的，先與醫師或助產師確認再做。"}},
+        {"@type":"Question","name":"沒有坐薰罩篷也可以做嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。用一條大浴巾蓋住大腿跟椅子就夠了，一件長裙也行。罩篷只是比較包得住，不是必需品。"}},
         {"@type":"Question","name":"坐薰可以加精油嗎？","acceptedAnswer":{"@type":"Answer","text":"不要。精油濃度太高，黏膜比皮膚脆弱許多，稀釋後也不建議。想要香氣，使用乾燥花草就足夠。"}},
         {"@type":"Question","name":"坐薰要坐多久、多久一次？","acceptedAnswer":{"@type":"Answer","text":"一次坐 15 到 20 分鐘，一個月一到兩次就夠。經期結束後幾天做最舒服。溫度的原則是：熱到需要忍就是太熱了。"}}
       ]

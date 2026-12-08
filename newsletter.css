@@ -1,0 +1,39 @@
+.newsletter-invitation {
+  box-sizing: border-box;
+  width: min(calc(100% - 2rem), 44rem);
+  margin: 3rem auto;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #e7dad0;
+  border-radius: 18px;
+  background: #fbf7f2;
+  color: #5a4a42;
+  text-align: center;
+}
+.newsletter-invitation h2 {
+  margin: 0 0 .75rem;
+  color: #5a4a42;
+  font-size: clamp(1.25rem, 4vw, 1.65rem);
+}
+.newsletter-invitation p {
+  margin: 0 auto 1.25rem;
+  max-width: 36rem;
+  line-height: 1.85;
+}
+.newsletter-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem 1.25rem;
+}
+.newsletter-actions a { color: #793e30; text-decoration: underline; }
+.newsletter-actions .newsletter-subscribe {
+  padding: .65rem 1.2rem;
+  border-radius: 999px;
+  background: #8e4c3a;
+  color: #fff;
+  text-decoration: none;
+}
+.newsletter-actions .newsletter-subscribe:hover { background: #713a2c; }
+.newsletter-actions a:focus-visible { outline: 2px solid #793e30; outline-offset: 4px; }
+@

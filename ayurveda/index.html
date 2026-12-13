@@ -691,6 +691,9 @@
     box-shadow: 0 8px 20px -8px rgba(184, 101, 74, 0.5);
     transition: transform 0.2s, box-shadow 0.2s;
   }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+  .hero-cta .btn-ghost { background: transparent; color: var(--primary-dark); border: 1.5px solid var(--primary); box-shadow: none; }
+  .hero-cta .btn-ghost:hover { background: rgba(184,101,74,.08); box-shadow: none; }
   .hero-cta .btn-primary:hover {
     transform: translateY(-2px);
     box-shadow: 0 12px 24px -8px rgba(184, 101, 74, 0.6);
@@ -1144,7 +1147,8 @@
     <span class="hero-tag">溫柔預約 · 用心陪伴每一位</span>
   </div>
   <div class="hero-cta">
-    <a href="#pricing" class="btn-primary">看療程方案</a>
+    <a href="postpartum/" class="btn-primary">我是產後媽媽</a>
+    <a href="#pricing" class="btn-primary btn-ghost">我想調養身心</a>
   </div>
 </header>
 <nav class="page-nav" aria-label="本頁目錄"><div class="pn-track"><a href="#for-whom">適合誰</a><a href="#techniques">療法</a><a href="#pricing">價目</a><a href="#location">地點</a><a href="#flow">流程</a><a href="#quiz-cta">體質測驗</a><a href="#safety">注意事項</a><a href="#faq">常見問題</a><a href="#testimonials">見證</a><a href="#reserve">預約</a></div></nav>

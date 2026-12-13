@@ -1,18 +1,36 @@
 /* ============================================================
    手機固定底部預約列（只在手機顯示，全站共用）
    - 往下捲 300px 後才出現；預約區進入畫面時自動隱藏，避免重複
-   - 阿育吠陀頁指向預約表單，其餘頁指向 15 分鐘免費通話
+   - 中文：阿育吠陀頁指向預約表單，其餘頁指向 15 分鐘免費通話
+   - 英日文：一般頁指向 LINE（副按鈕 Instagram），阿育吠陀頁指向各自的預約表單
    - 頁面已有自己的 .sticky-cta 時不插入
    ============================================================ */
 (function () {
   if (document.querySelector('.sticky-cta') || document.getElementById('bwm-bar')) return;
   var path = location.pathname;
-  var isAyur = path.indexOf('/ayurveda') === 0;
-  var CAL = 'https://calendly.com/birthwithmilliya/15min';
-  var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSeEDVIrbETJGQMQ1klpne87tIPtagF4qPY5_vfB6Mq5Wnez1A/viewform';
+  var lang = path.indexOf('/en/') === 0 ? 'en' : path.indexOf('/ja/') === 0 ? 'ja' : 'zh';
+  var isAyur = /^\/(en\/|ja\/)?ayurveda/.test(path);
   var LINE = 'https://line.me/R/ti/p/@859uhxmv';
-  var mainHref = isAyur ? FORM : CAL;
-  var mainText = isAyur ? '預約療程' : '預約 15 分鐘對話';
+  var IG = 'https://www.instagram.com/birth.with.milliya/';
+  var CFG = {
+    zh: {
+      main: isAyur ? '預約療程' : '預約 15 分鐘對話',
+      mainHref: isAyur ? 'https://docs.google.com/forms/d/e/1FAIpQLSeEDVIrbETJGQMQ1klpne87tIPtagF4qPY5_vfB6Mq5Wnez1A/viewform' : 'https://calendly.com/birthwithmilliya/15min',
+      side: 'LINE', sideHref: LINE
+    },
+    en: {
+      main: isAyur ? 'Book a session' : 'Message me on LINE',
+      mainHref: isAyur ? 'https://docs.google.com/forms/d/e/1FAIpQLScybScq2cEMowCyMLvMx3ardIxugvnjcwlDD1FF4INz7DBWkg/viewform' : LINE,
+      side: isAyur ? 'LINE' : 'Instagram', sideHref: isAyur ? LINE : IG
+    },
+    ja: {
+      main: isAyur ? '予約フォーム' : 'LINEで相談する',
+      mainHref: isAyur ? 'https://forms.gle/SQSEFrzTZygifxpH7' : LINE,
+      side: isAyur ? 'LINE' : 'Instagram', sideHref: isAyur ? LINE : IG
+    }
+  }[lang];
+  var mainHref = CFG.mainHref;
+  var mainText = CFG.main;
 
   var css = '#bwm-bar{display:none}' +
     '@media(max-width:760px){' +
@@ -34,7 +52,7 @@
   bar.id = 'bwm-bar';
   bar.setAttribute('role', 'complementary');
   bar.innerHTML = '<a class="bwm-main" href="' + mainHref + '" target="_blank" rel="noopener">' + mainText + '</a>' +
-    '<a class="bwm-line" href="' + LINE + '" target="_blank" rel="noopener">LINE</a>';
+    '<a class="bwm-line" href="' + CFG.sideHref + '" target="_blank" rel="noopener">' + CFG.side + '</a>';
   document.body.appendChild(bar);
   document.body.classList.add('bwm-has-bar');
 

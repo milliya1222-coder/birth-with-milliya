@@ -68,6 +68,18 @@
     .author-box{background:var(--cream,#faf6f2);border-radius:14px;padding:22px 24px;margin-top:34px;}
     .author-box .ab-body{font-size:.9rem;line-height:1.85;color:var(--cocoa-soft);}
     .sources{font-size:.82rem;color:var(--cocoa-soft);line-height:1.8;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);}
+    .voice-card{background:var(--cream,#faf6f2);border-radius:16px;padding:32px 30px 26px;margin-top:24px;position:relative;}
+    .voice-card::before{content:"\201C";position:absolute;top:2px;left:18px;font-family:'Cormorant Garamond',serif;font-size:4.2rem;line-height:1;color:var(--rose,#E29B86);opacity:.3;}
+    .voice-card p{position:relative;margin:0 0 16px;font-size:1.02rem;line-height:1.95;color:var(--cocoa,#4a3b34);}
+    .voice-card p:last-of-type{margin-bottom:0;}
+    .voice-meta{margin-top:22px;padding-top:16px;border-top:1px solid rgba(74,59,52,.1);font-size:.9rem;color:var(--cocoa-soft,#8a7a70);}
+    .voice-meta strong{color:var(--cocoa,#4a3b34);font-weight:600;}
+    .voice-card-soft{background:transparent;border:1px solid rgba(74,59,52,.12);margin-top:18px;}
+    .voice-card-soft p{font-size:.97rem;}
+    .voice-card-soft::before{opacity:.22;}
+    .voice-link{margin-top:14px;font-size:.9rem;line-height:1.8;color:var(--cocoa-soft,#8a7a70);}
+    .voice-link a{color:var(--rose,#E29B86);}
+    .voice-note{margin-top:16px;font-size:.82rem;line-height:1.8;color:var(--cocoa-soft,#8a7a70);opacity:.9;}
     .sources a{color:inherit;}
     /* 未完成標記（上線前須全部消失） */
     /* 草擬文字：Milliya 確認後移除 span.draft 標記 */
@@ -140,6 +152,27 @@
         </ol>
         <p>初回のご相談は無料です。料金は内容によって異なり、お話を伺ってから、わかりやすいお見積もりをお送りします。通訳同行は、時間と内容に応じて別途お見積もりします。</p>
 
+
+        <h2>寄り添ったあとに、こう話してくれました</h2>
+        <p>実際にこの道を歩いたお母さんたちの言葉です。ご本人の同意をいただき、お名前を出すかどうかもご本人の意向にしたがっています。</p>
+
+        <div class="voice-card">
+          <p>はじめてのオンラインのディスカバリーコールから、Milliya はたっぷりの支えをくれました。最初はビデオ通話だけだったのに、会った最初の一秒から、心から安心できる不思議な力がありました。彼女がそばにいてくれるだけで、出産という未知への不安や心配が、すうっと消えていくようでした。</p>
+          <p>安心感だけではありません。Milliya はとても専門的で、知識がとても豊かです。ウェブサイトでも妊娠・出産の情報を惜しみなく、無料でたくさん分かち合っていますし、相談の間もずっと助けてくれて、わたしの実際の必要に合わせてお見積もりを組んでくれました。</p>
+          <p>Milliya にとって、これは決してただのビジネスではありません。一人ひとりのお母さんと、その出産の旅を心から大切に思っているのが、本当に伝わってきます。この道のりに彼女がいてくれて、本当に幸運でした。ときには声を聞くだけで、あるいは携帯の連絡先に彼女がいると思うだけで、「きっと大丈夫」と思えたのです。</p>
+          <p>彼女に出会う前、ほかにもたくさんのドゥーラに相談し、面談もしました。でも Milliya と話したあとは、迷いなく彼女だと決めました。ドゥーラを探している方、妊娠・出産のこの旅で、より専門的な知識と、精神的・感情的な支えを求めている方には、Milliya が間違いなく最良の選択です。国際結婚のご家庭なら、流暢な英語でも対応してもらえます。</p>
+          <div class="voice-meta">&mdash; <strong>Rita</strong>さん・国際結婚のご家庭の妊婦さん（台北）、2026年12月</div>
+        </div>
+
+        <p class="voice-link">Rita さんが書いている無料の情報は、こちらから &rarr; <a href="../taiwan-shussan/">台湾で出産する — 日本人のための調査ガイド</a></p>
+
+        <div class="voice-card voice-card-soft">
+          <p>あなたに出会えて、本当にうれしいです！あなたがくれたものは言葉では説明しにくいけれど、本当にありがとう。あなたと話したあと、出産はきっと大丈夫だと思えました。</p>
+          <p>はじめての妊娠で、人生のこと、そして女性であることを、特に強く感じました。すてきな女性たちにたくさん出会って、女性がこんなにすごいことをできるなんて本当にすばらしい、と思いました。女性の力は本当に強いです。とくに、お互いを支え合い、ケアし合う感じが、とてもすてきです。</p>
+          <div class="voice-meta">&mdash; <strong>Rita</strong>さん、出産の数日前に</div>
+        </div>
+
+        <p class="voice-note">この二つの言葉は、国際結婚のご家庭の妊婦さん Rita さんからいただきました。妊娠中期の終わりごろから伴走しましたが、やりとりはすべてビデオ通話とメッセージで、出産まで一度も直接お会いすることはありませんでした。最後は手術室に入れるのが一人だけで、ご主人が付き添われたため、わたしはその日その場にいません。それでも彼女は、この言葉を書いてくれました。わたしが立ち会えなかったことも含めて、そのまま載せています。（原文は中国語です。）</p>
 
         <h2>よくあるご質問</h2>
         <div class="faq-item"><h3>助産師ですか？</h3><p>いいえ。医療職ではなく、非医療の伴走者です。医療の判断は医師・助産師の役割です。</p></div><div class="faq-item"><h3>必ず分娩室に入れますか？</h3><p>病院の方針によります。事前に一緒に確認して、入れない場合にどう支えるかも考えておきます。</p></div><div class="faq-item"><h3>対応できる言語は？</h3><p>中国語、日本語、英語です。</p></div><div class="faq-item"><h3>産前産後ドゥーラとはちがいますか？</h3><p>産後の暮らしを支える「産後ドゥーラ」とは別に、わたしは妊娠中から出産当日、産後までを通して伴走するバースドゥーラです。産後のケアはアーユルヴェーダの視点でお手伝いします。</p></div><div class="faq-item"><h3>湘南の外でも頼めますか？</h3><p>はい。オンラインなら、準備・バースプラン・産後のフォローまでどこからでも。</p></div><div class="faq-item"><h3>費用は？</h3><p>初回のご相談は無料です。ご相談内容に応じて、お話を伺ってから明確なお見積もりをお送りします。通訳同行は別途お見積もりします。</p></div>

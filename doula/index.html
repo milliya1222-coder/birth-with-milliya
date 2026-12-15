@@ -72,6 +72,16 @@
     .author-box .ab-body strong{color:var(--cocoa,#4a3b34);}
     .author-box .ab-body a{color:var(--rose,#E29B86);}
     .author-box .ab-date{margin-top:10px;font-size:.8rem;opacity:.7;}
+    .voice-card{background:var(--cream,#faf6f2);border-radius:16px;padding:32px 30px 26px;margin-top:24px;position:relative;}
+    .voice-card::before{content:"\201C";position:absolute;top:2px;left:18px;font-family:'Cormorant Garamond',serif;font-size:4.2rem;line-height:1;color:var(--rose,#E29B86);opacity:.3;}
+    .voice-card p{position:relative;margin:0 0 16px;font-size:1.04rem;line-height:1.95;color:var(--cocoa,#4a3b34);}
+    .voice-card p:last-of-type{margin-bottom:0;}
+    .voice-meta{margin-top:22px;padding-top:16px;border-top:1px solid rgba(74,59,52,.1);font-size:.9rem;color:var(--cocoa-soft,#8a7a70);}
+    .voice-meta strong{color:var(--cocoa,#4a3b34);font-weight:600;}
+    .voice-note{margin-top:16px;font-size:.82rem;line-height:1.8;color:var(--cocoa-soft,#8a7a70);opacity:.9;}
+    .voice-card-soft{background:transparent;border:1px solid rgba(74,59,52,.12);margin-top:18px;}
+    .voice-card-soft p{font-size:.98rem;}
+    .voice-card-soft::before{opacity:.22;}
   </style>
   <script src="/analytics.js" defer></script>
 <link rel="stylesheet" href="/newsletter.css">
@@ -213,15 +223,28 @@
     </div>
   </section>
 
-  <!-- 見證（可換成真實回饋） -->
-  <section class="svc-section">
+  <!-- 客戶回饋 · 真實回饋，經本人同意分享 -->
+  <section class="svc-section" id="voices">
     <div class="container svc-narrow reveal">
       <p class="section-eyebrow">媽媽們的話</p>
-      <h2>她們走過之後，這樣說</h2>
-      <figure style="margin-top:18px;">
-        <blockquote style="font-size:1.15rem;line-height:1.9;color:var(--cocoa);">「原本對生產充滿恐懼，是欣妙讓我相信自己的身體。那天我不是被生產『發生』在我身上，而是我自己把孩子迎接出來的。」</blockquote>
-        <figcaption style="margin-top:10px;color:var(--cocoa-soft);">—— 一位二寶媽媽</figcaption>
-      </figure>
+      <h2>陪著走過的人，這樣說</h2>
+      <p style="margin-top:14px;line-height:1.9;color:var(--cocoa-soft,#8a7a70);">以下回饋來自真實走過這段路的媽媽，皆經本人同意分享，並依她們的意願決定具名或不具名。</p>
+
+      <div class="voice-card">
+        <p>從第一次的線上 Discovery Call 開始，Milliya 就給了我滿滿的支持。即使我們最初只是透過視訊見面，但從見面的第一秒起，她就有一種讓人完全心安的魔力，彷彿只要有她在身邊，所有對生產未知的焦慮和擔憂都會煙消雲散。</p>
+        <p>除了給人十足的安全感，Milliya 也非常專業，擁有極為豐富的知識。在她的網站上她就已經無私地分享了非常多免費的孕產資源，而在諮詢過程中，她也會持續提供協助，並根據我個人的實際需求量身規劃報價。</p>
+        <p>對 Milliya 來說，這絕不僅僅是一份商業服務，你能真切感受到她是發自內心地關懷每一位媽媽以及她們的生產旅程。我真的非常慶幸這一路上有她的陪伴——有時候甚至只是聽到她的聲音，或是想到手機聯絡人裡有她的存在，就讓我覺得「一切都會沒事的」！</p>
+        <p>在遇到她之前，我也曾諮詢並面談過許多其他的 doula，但與 Milliya 聊過之後，我毫不猶豫地就決定是她了。如果你正在尋找 doula，或者希望在孕產這段旅程中獲得更多專業知識與精神、情感上的支持，Milliya 絕對是你最好的選擇。另外，如果你們是跨國家庭，她也能提供流利的英文服務。</p>
+        <div class="voice-meta">—— <strong>一位跨國家庭的準媽媽</strong>・台北，2026 年 12 月</div>
+      </div>
+
+      <div class="voice-card voice-card-soft">
+        <p>能遇到你真的很開心！文字很難解釋你給我的感受，但真的很謝謝你，跟你說過話後就覺得生產一切都不會有問題了！</p>
+        <p>第一次懷孕，對人生還有當女人這件事特別有感，遇到了很多很棒的女性，讓我覺得當一個女人能做這麼厲害的事情真的太棒了！女生的力量真強大，尤其一起支持照顧對方的感覺很棒！</p>
+        <div class="voice-meta">—— 同一位媽媽，寫在生產前幾天</div>
+      </div>
+
+      <p class="voice-note">這兩段話來自一位跨國家庭的準媽媽。我們從孕期中後期開始陪伴，全程只透過視訊與訊息——直到她生產，我們沒有見過面。最後因為醫院手術室只能有一位陪同者，由先生陪她進去，我沒有在那一天到場。她仍然願意寫下這些。我把它原樣放在這裡，包括我沒能陪到的部分。</p>
     </div>
   </section>
 

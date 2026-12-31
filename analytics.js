@@ -27,3 +27,39 @@
     anonymize_ip: true   // 不記錄完整 IP
   });
 })();
+
+/* ============================================================
+   聯絡點擊追蹤（GA4 事件）
+   line_click     點了 Milliya 的官方 LINE
+   booking_click  點了 Calendly、預約表單或諮詢表單
+   booking_done   在網頁內嵌的 Calendly 完成預約
+   只送事件名稱與頁面，不含任何個人資料。
+   ============================================================ */
+(function () {
+  var LINE = /line\.me\/.*@(859uhxmv|birthwithmilliya)/i;
+  var BOOKING = new RegExp([
+    'calendly\\.com/birthwithmilliya',
+    '1FAIpQLSeEDVIrbETJGQMQ1klpne87tIPtagF4qPY5_vfB6Mq5Wnez1A',  // 中文療程預約
+    '1FAIpQLScybScq2cEMowCyMLvMx3ardIxugvnjcwlDD1FF4INz7DBWkg',  // 英文療程預約
+    'forms\\.gle/(SQSEFrzTZygifxpH7|MCZ38b8pf2ByGyBk8)',          // 日文、中文預約
+    '1FAIpQLSdJagNYkKjd6Wrai_hA0LXy6sro1r5UBquStFfUCMIju8VqFQ',  // 英文諮詢
+    '1FAIpQLSfR3aJqSgYur-_cvvGXJvDYIArzPGuTLwWbvH9K0knGb8rAfA'   // 日文諮詢
+  ].join('|'));
+
+  function send(name) {
+    if (window.gtag) window.gtag('event', name, { page_path: location.pathname });
+  }
+  function onClick(e) {
+    var a = e.target && e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href;
+    try { href = decodeURIComponent(href); } catch (err) {}
+    if (LINE.test(href)) send('line_click');
+    else if (BOOKING.test(href)) send('booking_click');
+  }
+  document.addEventListener('click', onClick, true);
+  document.addEventListener('auxclick', function (e) { if (e.button === 1) onClick(e); }, true);
+  window.addEventListener('message', function (e) {
+    if (e.origin === 'https://calendly.com' && e.data && e.data.event === 'calendly.event_scheduled') send('booking_done');
+  });
+})();

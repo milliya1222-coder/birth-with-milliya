@@ -799,4 +799,6 @@ p{text-wrap:pretty;}
 .entry-body .service-more{margin-top:auto;}
 .entry-bridge{text-align:center;max-width:640px;margin:0 auto 64px;font-size:1rem;}
 .entry-bridge a{color:var(--rose-deep);}
+.entry-grid--3{grid-template-columns:repeat(3,1fr);}
+@media(max-width:960px){.entry-grid--3{grid-template-columns:1fr;}}
 @media(max-width:760px){.entry-grid{grid-template-columns:1fr;}.entry-card img{height:220px;}}
